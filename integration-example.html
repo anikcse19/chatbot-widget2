@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Integration Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    h1 {
+      color: #333;
+      text-align: center;
+    }
+
+    .feature {
+      background: #f8f9fa;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 8px;
+      border-left: 4px solid #007bff;
+    }
+
+    .code {
+      background: #2d3748;
+      color: #e2e8f0;
+      padding: 15px;
+      border-radius: 5px;
+      font-family: 'Courier New', monospace;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>🤖 Chatbot Widget Integration Example</h1>
+
+    <div class="feature">
+      <h3>✨ Features</h3>
+      <ul>
+        <li>Real-time messaging with Socket.IO</li>
+        <li>User authentication (signup/login)</li>
+        <li>Image sharing capabilities</li>
+        <li>Mobile-responsive design</li>
+        <li>Easy integration with any website</li>
+      </ul>
+    </div>
+
+    <div class="feature">
+      <h3>🚀 How to Integrate</h3>
+      <p>Simply add this code to your website:</p>
+      <div class="code">
+        &lt;script&gt;<br>
+        &nbsp;&nbsp;window.ChatbotConfig = {<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;apiUrl: 'https://your-api.com/api',<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;socketUrl: 'https://your-api.com',<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;adminId: 'your-admin-id'<br>
+        &nbsp;&nbsp;};<br>
+        &lt;/script&gt;<br>
+        &lt;script src="https://your-username.github.io/chatbot-widget/widget.js"&gt;&lt;/script&gt;
+      </div>
+    </div>
+
+    <div class="feature">
+      <h3>💬 Try the Widget</h3>
+      <p>Look for the chat button in the bottom-right corner of this page!</p>
+      <p>You can sign up, log in, and start chatting. The widget is fully functional and ready to use.</p>
+    </div>
+  </div>
+
+  <!-- Chatbot Widget Integration -->
+  <script>
+    window.ChatbotConfig = {
+      apiUrl: 'http://localhost:5000/api',
+      socketUrl: 'http://localhost:5000',
+      adminId: '68a064dc4596961fb3fdf461'
+    };
+  </script>
+  <script src="./widget.js"></script>
+</body>
+
+</html>
